@@ -1,0 +1,112 @@
+<svg viewBox="0 0 1100 700" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1100" height="700" fill="#ffffff"/>
+
+  <text x="550" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">
+    Use-Case Diagram — Inter-City Freight Load Matching Marketplace
+  </text>
+
+  <!-- System boundary -->
+  <rect x="200" y="55" width="650" height="600" fill="#f7f9fc" stroke="#333333" stroke-width="2" rx="6"/>
+  <text x="525" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">
+    Freight Load Matching Marketplace System
+  </text>
+
+  <!-- ACTORS -->
+  <g id="actor-shipper">
+    <circle cx="90" cy="140" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="154" x2="90" y2="200" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="65" y1="170" x2="115" y2="170" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="200" x2="70" y2="230" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="200" x2="110" y2="230" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="90" y="248" text-anchor="middle" font-size="13" font-weight="bold">Shipper</text>
+  </g>
+
+  <g id="actor-carrier">
+    <circle cx="90" cy="460" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="474" x2="90" y2="520" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="65" y1="490" x2="115" y2="490" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="520" x2="70" y2="550" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="520" x2="110" y2="550" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="90" y="568" text-anchor="middle" font-size="13" font-weight="bold">Freight Carrier</text>
+  </g>
+
+  <g id="actor-payment">
+    <circle cx="1000" cy="470" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1000" y1="484" x2="1000" y2="530" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="975" y1="500" x2="1025" y2="500" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1000" y1="530" x2="980" y2="560" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1000" y1="530" x2="1020" y2="560" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="1000" y="578" text-anchor="middle" font-size="12" font-weight="bold">Payment</text>
+    <text x="1000" y="592" text-anchor="middle" font-size="12" font-weight="bold">Gateway</text>
+    <text x="1000" y="606" text-anchor="middle" font-size="10" font-style="italic" fill="#555">(external)</text>
+  </g>
+
+  <!-- USE CASES: column A (x=310) -->
+  <g><ellipse cx="310" cy="130" rx="95" ry="32" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="310" y="126" text-anchor="middle" font-size="12">Post Freight</text>
+    <text x="310" y="140" text-anchor="middle" font-size="12">Load</text></g>
+
+  <g><ellipse cx="310" cy="250" rx="95" ry="32" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="310" y="254" text-anchor="middle" font-size="12">Accept Bid</text></g>
+
+  <g><ellipse cx="310" cy="580" rx="95" ry="34" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="310" y="576" text-anchor="middle" font-size="12">Rate Counterparty</text>
+    <text x="310" y="590" text-anchor="middle" font-size="11" font-style="italic">(Shipper/Carrier)</text></g>
+
+  <!-- column B (x=530) -->
+  <g><ellipse cx="530" cy="130" rx="95" ry="32" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="530" y="134" text-anchor="middle" font-size="12">Submit Bid</text></g>
+
+  <g><ellipse cx="530" cy="240" rx="100" ry="34" fill="#fff4e0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="530" y="236" text-anchor="middle" font-size="12">Verify Carrier</text>
+    <text x="530" y="250" text-anchor="middle" font-size="12">Credentials</text></g>
+
+  <g><ellipse cx="530" cy="360" rx="100" ry="34" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="530" y="356" text-anchor="middle" font-size="12">Submit Proof</text>
+    <text x="530" y="370" text-anchor="middle" font-size="12">of Delivery</text></g>
+
+  <g><ellipse cx="530" cy="480" rx="105" ry="34" fill="#e8f0fe" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="530" y="476" text-anchor="middle" font-size="12">Release Milestone</text>
+    <text x="530" y="490" text-anchor="middle" font-size="12">Payment</text></g>
+
+  <!-- column C (x=750) -->
+  <g><ellipse cx="750" cy="360" rx="90" ry="34" fill="#fff4e0" stroke="#1a1a1a" stroke-width="1.5"/>
+    <text x="750" y="356" text-anchor="middle" font-size="12">Raise Delivery</text>
+    <text x="750" y="370" text-anchor="middle" font-size="12">Dispute</text></g>
+
+  <!-- ASSOCIATIONS -->
+  <line x1="103" y1="148" x2="220" y2="132" stroke="#333" stroke-width="1.3"/>
+  <line x1="103" y1="158" x2="220" y2="248" stroke="#333" stroke-width="1.3"/>
+  <line x1="103" y1="200" x2="220" y2="578" stroke="#333" stroke-width="1.3"/>
+
+  <line x1="103" y1="450" x2="440" y2="140" stroke="#333" stroke-width="1.3"/>
+  <line x1="103" y1="465" x2="435" y2="360" stroke="#333" stroke-width="1.3"/>
+  <line x1="103" y1="480" x2="220" y2="568" stroke="#333" stroke-width="1.3"/>
+  <line x1="103" y1="455" x2="665" y2="365" stroke="#333" stroke-width="1.3"/>
+
+  <line x1="103" y1="150" x2="665" y2="355" stroke="#333" stroke-width="1.3"/>
+
+  <line x1="988" y1="470" x2="630" y2="478" stroke="#333" stroke-width="1.3"/>
+
+  <!-- INCLUDE relationship -->
+  <line x1="530" y1="162" x2="530" y2="204" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+  <text x="545" y="186" font-size="11" font-style="italic" fill="#333">&#171;include&#187;</text>
+
+  <!-- EXTEND relationship -->
+  <line x1="660" y1="360" x2="632" y2="360" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+  <text x="633" y="345" font-size="11" font-style="italic" fill="#333">&#171;extend&#187;</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Legend -->
+  <g id="legend">
+    <rect x="220" y="630" width="16" height="16" fill="#e8f0fe" stroke="#1a1a1a"/>
+    <text x="242" y="643" font-size="11">Primary use case</text>
+    <rect x="400" y="630" width="16" height="16" fill="#fff4e0" stroke="#1a1a1a"/>
+    <text x="422" y="643" font-size="11">Included / Extending use case</text>
+  </g>
+</svg>
